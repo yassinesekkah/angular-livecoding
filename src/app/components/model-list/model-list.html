@@ -1,0 +1,9 @@
+
+
+<div class="models-grid">
+
+    @for (item of modelsList(); track item.id) {
+            <app-model-card [model]="item"/>
+    }
+    
+</div>

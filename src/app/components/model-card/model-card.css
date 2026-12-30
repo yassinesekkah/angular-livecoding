@@ -1,0 +1,41 @@
+	.card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.provider {
+  font-size: 13px;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 20px;
+  margin: 8px 0 24px;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  padding: 12px 0;
+  border-top: 1px solid #e5e7eb;
+}
+
+.info span {
+  color: #6b7280;
+}
+
+.favorite-btn {
+  width: 100%;
+  margin-top: 16px;
+  padding: 10px;
+  border: 1px solid #2563eb;
+  border-radius: 6px;
+  background: white;
+  color: #2563eb;
+  cursor: pointer;
+}

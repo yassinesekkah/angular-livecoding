@@ -1,0 +1,16 @@
+
+<main class="catalogue">
+  <h1>Catalogue des modèles IA</h1>
+
+    <app-search (selected)="onInputChange($event)"/>
+  
+@if(loading()){
+    <p>loading...</p>
+}
+@else{
+<app-model-list [modelsList]  = "CatalogueModels()" />
+}
+  
+    
+  
+</main>

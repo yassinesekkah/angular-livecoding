@@ -1,0 +1,18 @@
+<article class="card">
+  <span class="provider"> {{model().provider}} </span>
+  <h2> {{model().name}} </h2>
+
+  <div class="info">
+    <span>Contexte</span>
+    <strong>{{model().contextWindow | number }} tokens</strong>
+  </div>
+
+  <div class="info">
+    <span>Prix en entrée</span>
+    <strong>{{model().inputPrice | currency: 'USD'}} / 1M tokens</strong>
+  </div>
+  
+  <button class="favorite-btn">
+	  Ajouter aux favoris
+</button>
+</article>
